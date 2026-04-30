@@ -1,0 +1,89 @@
+ACME CORP KNOWLEDGE BASE
+=========================
+
+RETURNS AND REFUNDS
+-------------------
+Our return policy allows customers to return products within 30 days of purchase.
+Items must be in original condition with all packaging intact.
+Refunds are processed within 3 to 5 business days after we receive the returned item.
+For damaged or defective items, we cover return shipping and provide a full refund.
+Contact support@acmecorp.com with photos of damage within 48 hours of delivery.
+Exchange option is available — we ship the new item once we receive your return.
+
+SHIPPING AND DELIVERY
+---------------------
+Standard shipping: 5-7 business days, $4.99, FREE on orders over $50.
+Express shipping: 2 business days, $12.99 flat rate.
+Overnight shipping: next business day, $24.99, must order before 2 PM EST.
+International shipping: available to 45+ countries, 7-21 business days.
+Customers receive tracking numbers via email when orders ship.
+Order modifications must be made within 1 hour of placement.
+
+PAYMENT METHODS
+---------------
+We accept Visa, Mastercard, American Express, Discover.
+Digital wallets supported: PayPal, Apple Pay, Google Pay.
+ACME Gift Cards can be used at checkout.
+All transactions encrypted with 256-bit SSL.
+We are PCI DSS Level 1 compliant — the highest standard.
+Cryptocurrency is not accepted at this time.
+
+ACCOUNTS AND SECURITY
+---------------------
+Account creation requires a valid email address.
+Two-factor authentication is available in Settings > Security.
+Password requirements: minimum 8 characters, mix of letters, numbers, symbols.
+Account deletion: Settings > Privacy > Delete Account, processed in 30 days.
+Transaction records retained 7 years per legal requirements.
+Personal data never sold to third parties.
+
+ACME REWARDS PROGRAM
+--------------------
+Free loyalty program — sign up takes 30 seconds.
+Earn 1 point per $1 spent on regular purchases.
+Earn 2 points per $1 on featured products.
+100 points equals $5 off any future order.
+Members get early access to sales — 24 hours before public.
+Birthday bonus: 100 free points on your birthday month.
+Tier system: Bronze (0-499 pts), Silver (500-1999), Gold (2000+).
+
+PRODUCTS AND WARRANTIES
+-----------------------
+Standard warranty: 1 year on all products against defects.
+Electronics extended warranty: 2 years included.
+Premium extended plans: available at checkout for additional fee.
+SKU codes follow format: ACM-XX-NNNNN (e.g. ACM-EL-12345).
+Product manuals available at acmecorp.com/manuals.
+Bulk pricing: 10% off 10+ units, 20% off 50+ units, custom pricing 100+.
+
+CUSTOMER SUPPORT
+----------------
+Email: support@acmecorp.com (response within 24 hours).
+Phone: 1-800-ACME-HELP (1-800-226-3435).
+Hours: Monday-Friday 9 AM - 6 PM EST, Saturday 10 AM - 4 PM EST.
+Live chat available on website during business hours.
+Priority support included with Gold tier rewards membership.
+
+PRIVACY AND DATA
+----------------
+We collect: name, email, shipping address, purchase history.
+Cookies used for browsing experience improvement.
+GDPR compliant for EU customers — Article 17 right to erasure honored.
+Marketing emails opt-in only — unsubscribe in Settings > Notifications.
+Data retention: active accounts indefinitely, deleted accounts 30 days.
+
+SHIPPING ERROR RESOLUTION
+-------------------------
+If you receive the wrong item, contact us within 7 days.
+We pay for return shipping using prepaid label sent via email.
+Replacement ships within 24 hours of confirmation.
+Lost packages: report after 14 business days for full refund or replacement.
+Address changes: contact support before order processes (within 1 hour).
+
+PROMOTIONAL CODES
+-----------------
+Promo codes apply at checkout in the discount field.
+One promo code per order maximum.
+Codes cannot combine with rewards points redemption.
+Expired codes: contact support for case-by-case extension.
+First-time buyer code WELCOME15 gives 15% off (max $50 discount).

@@ -1,0 +1,17 @@
+# RAG Pipelines — Dependencies
+
+openai>=1.30.0
+chromadb>=0.5.0
+langchain-text-splitters>=0.2.0
+
+# Hybrid search (BM25)
+rank-bm25>=0.2.2
+
+# Reranking (free local cross-encoder)
+sentence-transformers>=2.7.0
+
+# Optional: web search for CRAG
+# tavily-python>=0.3.0
+
+# Optional: PDF support
+pypdf>=4.0.0
